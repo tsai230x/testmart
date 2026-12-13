@@ -1,0 +1,6 @@
+{
+  "name": "美廉社 Simple Mart",
+  "description": "簡潔直覺的美廉社社區生活 APP 互動原型：會員條碼與發票載具二合一結帳、本週優惠商品與採買清單、待領包裹提醒、鄰近門市查詢。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
